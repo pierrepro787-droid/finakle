@@ -1,0 +1,160 @@
+{
+  "voice_start": {
+    "sounds": []
+  },
+  "voice_countdown": {
+    "sounds": []
+  },
+  "voice_select": {
+    "sounds": []
+  },
+  "voice_pause": {
+    "sounds": []
+  },
+  "voice_exhausted": {
+    "sounds": []
+  },
+  "voice_level_1": {
+    "sounds": []
+  },
+  "voice_level_2": {
+    "sounds": []
+  },
+  "voice_level_3": {
+    "sounds": []
+  },
+  "voice_level_4": {
+    "sounds": []
+  },
+  "voice_level_5": {
+    "sounds": []
+  },
+  "sfx_tick": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/tick",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_countdown": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/countdown",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_announce": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/announce",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_spin_start": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/spin_start",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_slowdown": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/slowdown",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_select": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/select",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_reveal": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/reveal",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_level_1": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/level_1",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_level_2": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/level_2",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_level_3": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/level_3",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_level_4": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/level_4",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_level_5": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/level_5",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_chaos": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/chaos",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_levelup": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/levelup",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_start": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/start",
+        "stream": false
+      }
+    ]
+  },
+  "sfx_pause": {
+    "sounds": [
+      {
+        "name": "shine_roulettinette:sfx/pause",
+        "stream": false
+      }
+    ]
+  }
+}

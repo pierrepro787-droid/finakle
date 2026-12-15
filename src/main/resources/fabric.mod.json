@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "shine_roulettinette",
+  "version": "${version}",
+  "name": "Shine Roulettinette",
+  "description": "Un défi Minecraft multijoueur à contraintes aléatoires toutes les 5 minutes, avec roulette animée.",
+  "authors": [
+    "Shine Roulettinette"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/shine_roulettinette/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fr.contraintessmp.ContraintesSmp"
+    ],
+    "client": [
+      "fr.contraintessmp.client.ShineClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
